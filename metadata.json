@@ -1,0 +1,6 @@
+{
+  "name": "MY-FloodGuard",
+  "description": "Malaysia multilingual voice-first flood early warning and AI rumour verification system powered by JPS open data and deterministic NADMA threshold rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
