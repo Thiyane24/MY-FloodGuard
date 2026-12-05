@@ -23,7 +23,7 @@ Built for the **ATOX × TAMAPUSC Malaysia AI Hackathon 2026** (4–6 December 20
 | **Live Prototype URL** | `https://my-floodguard.onrender.com` |
 | **Attrax Demo Submission** | `[Confirm submitted before 6 Dec, 12:00 noon MYT]` |
 | **Project & PPT Submission** | `[Confirm slides + form submitted before 6 Dec, 12:00 noon MYT]` |
-| **Playable Backup Recording** | `[Link to MP4/MOV screen recording with audio]` |
+| **Playable Backup Recording** | `[Watch Demo Video on YouTube](https://youtu.be/kHd8euHtedw) |` |
 | **Presentation Slides (PDF/PPT)** | `[Link to slide deck & local PDF backup]` |
 
 ---
