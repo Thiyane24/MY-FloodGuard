@@ -392,32 +392,6 @@ Per **Section 05 (Responsible Collaboration)** of the Participant Handbook:
 
 ---
 
-## 14. Hackathon Programme & Submission Checklist
+## 14. License
 
-Quick reference from the **ATOX × TAMAPUSC Malaysia AI Hackathon 2026 Participant Handbook** (all times **MYT / UTC+8**; venue: **Auditorium 3, Block C, Level 9, Asia Pacific University, Kuala Lumpur**):
-
-### Key Dates & Schedule
-- **Registration Deadline:** 3 December 2026, 12:00 noon MYT — [luma.com/jaj86dvg](https://luma.com/jaj86dvg)
-- **Friday, 4 December (13:00–14:00):** Online introductory briefing via Microsoft Teams
-- **Saturday, 5 December (09:00–18:00):** Opening, rules, tracks, Cradle Fund sharing, **Hi3D Creator Workshop (13:00–15:00)**, building & mentoring
-- **Sunday, 6 December:**
-  - `08:30–09:00` — Check-in & technical checks
-  - `09:00–12:00` — Final polish & demo rehearsal
-  - **`12:00 noon` — HARD SUBMISSION DEADLINE (both Demo Submission and Project & PPT Submission required)**
-  - `13:00–15:00` — Project walkthrough by 6–8 judges (shortlisting 8–10 finalists)
-  - `15:00–16:30` — Finalist pitches (**3-min pitch + 3-min Q&A** per project)
-  - `16:30–17:30` — Awards ceremony, networking & closing
-
-### Dual Submission Checklist (Complete Before 6 Dec, 12:00 noon MYT)
-- [ ] **Attrax Demo Submission** completed and public link verified in an incognito browser
-- [ ] **Project & PPT Submission** form completed with team name, member names, contact & track
-- [ ] Presentation slides exported with a **local PDF backup**
-- [ ] **Playable local screen recording** (with Bahasa Melayu & Tamil audio captured) in case venue Wi-Fi drops
-- [ ] Pre-warmed Tamil & BM voice playback tested on demo laptop (`Replay Mode` works even if `api.data.gov.my` is slow)
-- [ ] API key kept inside local `.env` / server secrets only (no credentials visible in slides, repo, or shared links)
-- [ ] *(Optional — if attending Hi3D workshop)* Separate workshop submission at [portfolio.attrax.ai/hi3d](https://portfolio.attrax.ai/hi3d)
-
-### Organiser Contact
-- **Event & Registration:** [https://luma.com/jaj86dvg](https://luma.com/jaj86dvg)
-- **Enquiries:** `contact@atox.global`
-- **Organisers:** ATOX, Watcha, and TAMAPUSC (APU) · **Exclusive AI 3D Special-Track Partner:** Hi3D
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
